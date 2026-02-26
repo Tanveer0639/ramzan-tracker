@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌙 Ramzan 30 Roza Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NIGHT SKY BACKGROUND -->
+    <div class="night-sky">
+        <div class="sparkle" style="top:20%; left:10%;"></div>
+        <div class="sparkle" style="top:40%; left:70%;"></div>
+        <div class="sparkle" style="top:60%; left:30%;"></div>
+        <div class="sparkle" style="top:25%; left:85%;"></div>
+        <div class="sparkle" style="top:75%; left:50%;"></div>
+        <div class="stars layer1"></div>
+        <div class="stars layer2"></div>
+        <div class="stars layer3"></div>
+        <div class="shooting-star"></div>
+        <div class="moon"></div>
+        <div class="fog"></div>
+        <div class="mosque">
+            <div class="crescent"></div>
+            <div class="windows"></div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <h1 class="title">🌙 Ramzan</h1>
+
+        <!-- SHORT ISLAMIC INTRO -->
+        <section class="card">
+            <p style="font-size:14px; line-height:1.6;">
+                Ramadan is the blessed month of mercy and forgiveness. 
+                May Allah ﷻ accept our fasting, prayers and good deeds.
+            </p>
+            <p style="font-style:italic; font-size:13px; margin-top:8px;">
+                “Whoever fasts Ramadan with faith and seeking reward, 
+                his past sins will be forgiven.”  
+                <br><small>(Sahih al-Bukhari & Muslim)</small>
+            </p>
+        </section>
+
+        <!-- DAY -->
+        <h2 id="dayTitle" class="day">Loading...</h2>
+
+        <!-- TIMINGS -->
+        <section class="card">
+            <h3>Roza Timings</h3>
+            <p>🌅 Sehri Ends: <span id="sehriTime">--</span></p>
+            <p>🌇 Iftar Starts: <span id="iftarTime">--</span></p>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section class="card">
+            <h3>🕰 Ramadan Countdown</h3>
+            <h2 id="liveClock" style="color:gold;"></h2>
+            <p id="countdownText">Loading...</p>
+        </section>
+
+        <!-- CHALLENGES -->
+        <section class="card">
+            <h3>✨ Today's 5 Challenges</h3>
+            <ul>
+                <li><input type="checkbox" class="tracker"> Give Sadaqah</li>
+                <li><input type="checkbox" class="tracker"> Learn 1 Hadith</li>
+                <li><input type="checkbox" class="tracker"> Memorize 1 Dua</li>
+                <li><input type="checkbox" class="tracker"> Help Someone</li>
+                <li><input type="checkbox" class="tracker"> Read 1 Page Quran</li>
+            </ul>
+        </section>
+
+        <!-- NAMAZ -->
+        <section class="card">
+            <h3>🕌 Namaz Tracker</h3>
+            <ul>
+                <li><input type="checkbox" class="tracker"> Fajr</li>
+                <li><input type="checkbox" class="tracker"> Zuhr</li>
+                <li><input type="checkbox" class="tracker"> Asr</li>
+                <li><input type="checkbox" class="tracker"> Maghrib</li>
+                <li><input type="checkbox" class="tracker"> Isha</li>
+            </ul>
+        </section>
+
+        <!-- PROGRESS -->
+        <section class="card">
+            <h3>📊 Daily Progress</h3>
+            <div class="progress-container">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+            <p id="progressText">0% Completed</p>
+        </section>
+
+        <!-- CALENDAR -->
+        <section class="card">
+            <h3>📅 30-Day Ramadan Tracker</h3>
+            <div id="calendarGrid" class="calendar-grid"></div>
+            <p id="overallText">Overall: 0% Completed</p>
+        </section>
+
+        <!-- FOOTER CREDIT -->
+        <p style="text-align:center; font-size:11px; opacity:0.6; margin-top:15px;">
+            Built for Ramadan with sincerity | Tanveer
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
